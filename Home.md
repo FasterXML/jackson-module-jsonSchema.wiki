@@ -9,7 +9,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 ### Javadocs for 2.x:
 
 * [[2.2.0 | http://FasterXML.github.com/jackson-module-jsonSchema/javadoc/2.2.0/]]
-* [[2.0.x | http://FasterXML.github.com/jackson-module-jsonSchema/javadoc/2.1.0/]]
+* [[2.1.x | http://FasterXML.github.com/jackson-module-jsonSchema/javadoc/2.1.0/]]
 
 ## Download
 
