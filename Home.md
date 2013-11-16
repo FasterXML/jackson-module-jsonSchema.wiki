@@ -8,15 +8,15 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
-* [[2.3.0 | http://FasterXML.github.com/jackson-module-jsonSchema/javadoc/2.3.0/]]
-* [[2.2.0 | http://FasterXML.github.com/jackson-module-jsonSchema/javadoc/2.2.0/]]
-* [[2.1.x | http://FasterXML.github.com/jackson-module-jsonSchema/javadoc/2.1.0/]]
+* [[2.3 | http://FasterXML.github.com/jackson-module-jsonSchema/javadoc/2.3.0/]]
+* [[2.2 | http://FasterXML.github.com/jackson-module-jsonSchema/javadoc/2.2.0/]]
+* [[2.1 | http://FasterXML.github.com/jackson-module-jsonSchema/javadoc/2.1.0/]]
 
 ## Download
 
 ### Stable versions
 
-* [[2.3.0 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.3.0/jackson-module-jsonSchema-2.3.0.jar ]]
+* [[2.3.0 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.3.0/jackson-module-jsonSchema-2.3.0.jar ]] (14-Nov-2013)
 * [[2.2.3 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.2.3/jackson-module-jsonSchema-2.2.3.jar ]]
 * [[2.1.5 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.1.5/jackson-module-jsonSchema-2.1.5.jar ]]
 
