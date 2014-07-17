@@ -18,7 +18,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 ### Stable versions
 
 * [[2.4.0 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.4.0/jackson-module-jsonSchema-2.4.0.jar ]] (02-Jun-2014)
-* [[2.3.4 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.3.4/jackson-module-jsonSchema-2.3.4.jar ]] (10-Apr-2014)
+* [[2.3.4 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.3.4/jackson-module-jsonSchema-2.3.4.jar ]] (17-Jul-2014)
 * [[2.2.3 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.2.3/jackson-module-jsonSchema-2.2.3.jar ]]
 * [[2.1.5 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.1.5/jackson-module-jsonSchema-2.1.5.jar ]]
 
