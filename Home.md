@@ -22,6 +22,15 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 * [[2.2.3 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.2.3/jackson-module-jsonSchema-2.2.3.jar ]]
 * [[2.1.5 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.1.5/jackson-module-jsonSchema-2.1.5.jar ]]
 
+### Maven build
+Doc is wrong for maven artefact location. It is under module now, not databind.
+
+        <dependency>
+        	<groupId>com.fasterxml.jackson.module</groupId>
+        	<artifactId>jackson-module-jsonSchema</artifactId>
+        	<version>2.4.0</version>
+        </dependency>
+
 ### Snapshots
 
 Snapshots can be found from Sonatype Maven Snapshot repository:
