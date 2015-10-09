@@ -27,7 +27,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 * [[2.1.5 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.1.5/jackson-module-jsonSchema-2.1.5.jar ]] (03-May-2013)
 
 ### Maven build
-Doc is wrong for maven artefact location. It is under module now, not databind.
+Doc is wrong for maven artifact location. It is under module now, not databind.
 
         <dependency>
         	<groupId>com.fasterxml.jackson.module</groupId>
