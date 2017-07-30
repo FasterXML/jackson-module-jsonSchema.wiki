@@ -8,7 +8,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
-* [[2.9 (pr1) | http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.9.pr1]]
+* [2.9](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.9.pr1)
 * [[2.8 | http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.8/]]
 * 2.7 (Not published; build from source)
 * [[2.6 | http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.6/]]
@@ -22,9 +22,10 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Stable versions for 2.x
 
-_Note: See the [[Maven Repo | http://mvnrepository.com/artifact/com.fasterxml.jackson.module/jackson-module-jsonSchema]] for a complete list of available versions._
+_Note: See the [Maven Repo](http://mvnrepository.com/artifact/com.fasterxml.jackson.module/jackson-module-jsonSchema) for a complete list of available versions._
 
-* [[2.8.0rc1 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.8.0.rc1/jackson-module-jsonSchema-2.8.0.rc1.jar ]] (07-Jun-2016) **Release Candidate**
+* [2.9.0](http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.9.0/jackson-module-jsonSchema-2.9.0.jar) (30-Jul-2017)
+* [2.8.9](http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.8.9/jackson-module-jsonSchema-2.8.9.jar) (12-Jun-2017)
 * [[2.7.4 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.7.4/jackson-module-jsonSchema-2.7.4.jar ]] (29-Apr-2016)
 * [[2.6.7 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.6.7/jackson-module-jsonSchema-2.6.7.jar ]] (05-Jun-2016)
 * [[2.5.5 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.5.5/jackson-module-jsonSchema-2.5.5.jar ]] (07-Dec-2015)
