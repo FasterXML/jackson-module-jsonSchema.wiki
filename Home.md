@@ -8,9 +8,9 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
-* [2.10](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.10)
-* [2.9](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.9)
-* [2.8](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.8)
+* [2.10](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.10/)
+* [2.9](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.9/)
+* [2.8](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.8/)
 * 2.7 (Not published; build from source)
 * [[2.6 | http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.6/]]
 * [[2.5 | http://FasterXML.github.io/jackson-module-jsonSchema/javadoc/2.5/]]
