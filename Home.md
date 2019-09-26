@@ -8,8 +8,9 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
+* [2.10](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.10)
 * [2.9](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.9)
-* [[2.8 | http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.8/]]
+* [2.8](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.8)
 * 2.7 (Not published; build from source)
 * [[2.6 | http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.6/]]
 * [[2.5 | http://FasterXML.github.io/jackson-module-jsonSchema/javadoc/2.5/]]
@@ -24,15 +25,10 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 _Note: See the [Maven Repo](http://mvnrepository.com/artifact/com.fasterxml.jackson.module/jackson-module-jsonSchema) for a complete list of available versions._
 
-* [2.9.0](http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.9.0/jackson-module-jsonSchema-2.9.0.jar) (30-Jul-2017)
+* [2.10.0](http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.10.0/jackson-module-jsonSchema-2.10.0.jar) (26-Sep-2019)
+* [2.9.10](http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.9.10/jackson-module-jsonSchema-2.9.10.jar) (September 2019)
 * [2.8.9](http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.8.9/jackson-module-jsonSchema-2.8.9.jar) (12-Jun-2017)
 * [[2.7.4 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.7.4/jackson-module-jsonSchema-2.7.4.jar ]] (29-Apr-2016)
-* [[2.6.7 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.6.7/jackson-module-jsonSchema-2.6.7.jar ]] (05-Jun-2016)
-* [[2.5.5 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.5.5/jackson-module-jsonSchema-2.5.5.jar ]] (07-Dec-2015)
-* [[2.4.6 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.4.6/jackson-module-jsonSchema-2.4.6.jar ]] (23-Apr-2015)
-* [[2.3.5 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.3.5/jackson-module-jsonSchema-2.3.5.jar ]] (14-Jan-2015)
-* [[2.2.3 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.2.3/jackson-module-jsonSchema-2.2.3.jar ]] (24-Aug-2013)
-* [[2.1.5 | http://central.maven.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.1.5/jackson-module-jsonSchema-2.1.5.jar ]] (03-May-2013)
 
 ### Build Script Dependency
 
@@ -50,7 +46,7 @@ _Note: Older documents may indicate the wrong artifact location of <strike>`com.
 
 > **Gradle:**
 
-    compile group: 'com.fasterxml.jackson.module', name: 'jackson-module-jsonSchema', version: '2.7.4'
+    compile group: 'com.fasterxml.jackson.module', name: 'jackson-module-jsonSchema', version: '2.9.10'
 
 #### Snapshots
 
@@ -76,5 +72,5 @@ _Note: Snapshots are pushed to the Sonatype Maven Snapshot repository._
         maven { url 'https://oss.sonatype.org/content/repositories/snapshots' }
     }
     
-    compile group: 'com.fasterxml.jackson.module', name: 'jackson-module-jsonSchema', version: '2.7.4-SNAPSHOT'
+    compile group: 'com.fasterxml.jackson.module', name: 'jackson-module-jsonSchema', version: '2.10.0-SNAPSHOT'
 
