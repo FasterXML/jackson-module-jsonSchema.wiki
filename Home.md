@@ -8,6 +8,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
+* [2.13](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.13/)
 * [2.12](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.12/)
 * [2.11](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.11/)
 * [2.10](http://fasterxml.github.io/jackson-module-jsonSchema/javadoc/2.10/)
@@ -30,12 +31,12 @@ See the [Maven Repo](http://mvnrepository.com/artifact/com.fasterxml.jackson.mod
     <dependency>
         <groupId>com.fasterxml.jackson.module</groupId>
         <artifactId>jackson-module-jsonSchema</artifactId>
-        <version>2.12.0</version>
+        <version>2.13.0</version>
     </dependency>
 
 > **Gradle:**
 
-    compile group: 'com.fasterxml.jackson.module', name: 'jackson-module-jsonSchema', version: '2.12.0'
+    compile group: 'com.fasterxml.jackson.module', name: 'jackson-module-jsonSchema', version: '2.13.0'
 
 #### Snapshots
 
@@ -52,7 +53,7 @@ _Note: Snapshots are pushed to the Sonatype Maven Snapshot repository._
     <dependency>
         <groupId>com.fasterxml.jackson.module</groupId>
         <artifactId>jackson-module-jsonSchema</artifactId>
-        <version>2.11.4-SNAPSHOT</version>
+        <version>2.13.1-SNAPSHOT</version>
     </dependency>
 
 > **Gradle:**
@@ -61,5 +62,5 @@ _Note: Snapshots are pushed to the Sonatype Maven Snapshot repository._
         maven { url 'https://oss.sonatype.org/content/repositories/snapshots' }
     }
     
-    compile group: 'com.fasterxml.jackson.module', name: 'jackson-module-jsonSchema', version: '2.11.4-SNAPSHOT'
+    compile group: 'com.fasterxml.jackson.module', name: 'jackson-module-jsonSchema', version: '2.13.1-SNAPSHOT'
 
